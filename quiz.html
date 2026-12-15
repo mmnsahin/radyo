@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radyoloji vakaları: quiz</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="in"><h1>Radyoloji quiz</h1><nav><a href="index.html">Liste</a><a class="on" href="quiz.html">Quiz</a></nav></div></header>
+<main>
+<div class="bar">
+  <select id="topic"><option value="">Tüm konular</option></select>
+  <span class="progress" id="prog"></span>
+</div>
+<div class="case" id="card">
+  <h3 id="title"><span class="num" id="num"></span></h3>
+  <img class="img" id="img" alt="Vaka görüntüsü">
+  <p class="stem" id="stem"></p>
+  <ol class="qa" id="qs"></ol>
+  <div class="note hidden" id="note"></div>
+  <div class="bar">
+    <button class="primary" id="next">Sonraki soru</button>
+    <button id="new">Yeni vaka</button>
+    <span class="kbd">Boşluk / Enter: ilerle</span>
+  </div>
+  <div class="src hidden" id="srcbox"><a id="full" target="_blank">Orijinal slayt</a> · <a id="inlist">Listede gör</a></div>
+</div>
+</main>
+<script src="data.js"></script>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad=n=>String(n).padStart(3,'0');
+const $=id=>document.getElementById(id);
+const topic=$('topic');
+for(const g of GROUPS){const k=CASES.filter(c=>c.group===g.id).length;if(k)topic.insertAdjacentHTML('beforeend',`<option value="${g.id}">${esc(g.name)} (${k})</option>`);}
+let deck=[],cur=null,shown=0,revealed=false,seen=0;
+function pool(){return CASES.filter(c=>!topic.value||c.group===topic.value);}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function newCase(){
+  if(!deck.length){deck=shuffle(pool().slice());seen=0;}
+  cur=deck.pop();seen++;shown=1;revealed=false;render();
+}
+function render(){
+  const c=cur,total=pool().length;
+  $('prog').textContent=`Bu turda ${seen}/${total}`;
+  $('num').textContent='Vaka';
+  $('title').innerHTML=`<span class="num">Vaka</span>`;
+  $('img').src=`img/slide-${pad(c.n)}.jpg`;
+  $('stem').textContent=c.stem||'';$('stem').classList.toggle('hidden',!c.stem);
+  let h='';
+  for(let i=0;i<shown;i++){
+    h+=`<li><div class="q">${esc(c.questions[i])}</div>`;
+    if(revealed){const a=c.answers[i]||'';h+=a?`<div class="a">${esc(a)}</div>`:`<div class="a none">Sunumda yazılı cevap yok</div>`;}
+    h+='</li>';
+  }
+  $('qs').innerHTML=h;
+  $('note').classList.toggle('hidden',!(revealed&&c.note));
+  if(revealed&&c.note)$('note').textContent='Not: '+c.note;
+  if(revealed){
+    $('title').innerHTML=`<span class="num">Slayt ${c.n}</span> · ${esc(c.title)}`;
+    $('full').href=`full/slide-${pad(c.n)}.jpg`;$('inlist').href=`index.html#vaka-${c.n}`;
+  }
+  $('srcbox').classList.toggle('hidden',!revealed);
+  const next=$('next');
+  if(revealed){next.textContent='Yeni vaka';}
+  else if(shown<c.questions.length){next.textContent='Sonraki soru';}
+  else{next.textContent='Cevapları göster';}
+}
+function advance(){
+  if(revealed)return newCase();
+  if(shown<cur.questions.length){shown++;}else{revealed=true;}
+  render();
+}
+$('next').onclick=advance;
+$('new').onclick=newCase;
+topic.onchange=()=>{deck=[];newCase();};
+document.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&e.target.tagName!=='SELECT'&&e.target.tagName!=='BUTTON'){e.preventDefault();advance();}});
+newCase();
+</script>
+</body></html>

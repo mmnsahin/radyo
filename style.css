@@ -1,0 +1,33 @@
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2430;--muted:#5b6577;--line:#dde1e8;--accent:#1f6feb;--ok:#0f7b3f;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#12151a;--card:#1b2028;--text:#e6e9ee;--muted:#9aa4b4;--line:#2c333e;--accent:#4c8dff;--ok:#4cc38a;--warn:#e0a84a}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+header .in{max-width:1000px;margin:auto;padding:10px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header h1{font-size:18px;margin:0;flex:1}
+nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-weight:600}
+nav a.on{color:var(--accent)}
+main{max-width:1000px;margin:auto;padding:16px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 20px}
+.toc a{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;background:var(--card)}
+h2.group{margin:28px 0 12px;font-size:20px;border-bottom:2px solid var(--accent);padding-bottom:4px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:0 0 16px}
+.case h3{margin:0 0 8px;font-size:17px}
+.case .num{color:var(--muted);font-weight:500;font-size:14px}
+.img{display:block;max-width:100%;max-height:70vh;margin:8px auto;border-radius:6px;background:#000}
+.src{font-size:13px;color:var(--muted)}
+.src a{color:var(--accent)}
+.stem{font-style:italic;margin:8px 0}
+ol.qa{padding-left:22px;margin:8px 0}
+ol.qa li{margin:0 0 10px}
+.q{font-weight:600}
+.a{color:var(--ok);margin-top:2px}
+.a.none{color:var(--warn);font-style:italic}
+.note{font-size:14px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px;margin-top:8px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+button,select{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+.progress{font-size:13px;color:var(--muted);margin-left:auto}
+.hidden{display:none}
+.kbd{font-size:12px;color:var(--muted)}
