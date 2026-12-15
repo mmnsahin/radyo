@@ -538,5 +538,264 @@ window.CASES = [
       "Artmış AC kanlanması, azalmış AC kanlanması, normal AC kanlanması ile seyreden KKH",
       "Soldan sağa şantlı, artmış AC kanlanması olan grup (VSD, ASD, PDA)"
     ]
+  },
+  {
+    "n": 36,
+    "group": "kardiyak",
+    "title": "Siyanotik KKH, Fallot tetralojisi",
+    "stem": "Doğumdan beri siyanotik olan çocuk hasta",
+    "questions": [
+      "Grafideki bulguları tanımlayınız.",
+      "Konjenital kalp hastalıklarını sınıflandırınız.",
+      "Bu hastada hangi tür bir konjenital kalp hastalığı düşünürsünüz?"
+    ],
+    "answers": [
+      "Sağ ventrikül hipertrofisine ikincil kalbin apeksi yukarı çıkmış, aort topuzu sağda, pulmoner konus konkav, akciğer damarlanması azalmış",
+      "Artmış AC kanlanması, azalmış AC kanlanması, normal AC kanlanması ile seyreden KKH",
+      "Azalmış akciğer kanlanması ile seyreden KKH, Fallot tetralojisi"
+    ]
+  },
+  {
+    "n": 37,
+    "group": "kardiyak",
+    "title": "Perikardiyal efüzyon",
+    "stem": "Nefes darlığı ve egzersiz kapasitesinin giderek azalması şikayeti olan 40 yaşında hasta",
+    "questions": [
+      "Grafideki bulguları tanımlayınız.",
+      "Perikardiyal efüzyonun radyografik bulgularını anlatınız.",
+      "Perikardiyal efüzyon tanısı ve ayırıcı için hangi görüntüleme yöntemleri kullanılabilir?"
+    ],
+    "answers": [
+      "Kalp boyutlarında “sürahi” şeklinde artış",
+      "Kalp boyutlarında simetrik ve ani artış, en büyük transvers çapın kardiyofrenik sinüsün hemen üstünde olması, kalp kenarlarının düzleşmesi ve keskinleşmesi",
+      "EKO, BT, MRG"
+    ]
+  },
+  {
+    "n": 38,
+    "group": "kardiyak",
+    "title": "Konjestif kalp yetmezliği",
+    "stem": "Nefes darlığı şikayeti olan 75 yaşında hasta",
+    "questions": [
+      "Grafi üzerinde mediasten ve kalp kenarlarını oluşturan yapıları tanımlayınız.",
+      "Patolojik bulguları tanımlayınız.",
+      "Konjestif kalp yetmezliğinin radyografik bulgularını tanımlayınız.",
+      "İnterstisyel ödemin radyografik bulgularını anlatınız."
+    ],
+    "answers": [
+      "Sağ atrium, çıkan aort, SVK, aort topuzu, pulmoner konus, sol ventrikül",
+      "Kardiyomegali, mediastende genişleme, akciğer damarlanmasında artma, damar keskinliğinin azalması, septal kalınlaşmalar",
+      "Mediastende genişleme, kalpte büyüme, akciğer damarlanmasında redistribüsyon, interstisyel ödem, alveolar ödem, plevral sıvı",
+      "Damar keskinliğinin azalması, peribronşiyal kılıflanma, interlobüler septal kalınlaşmalar (Kerley A, B, C çizgileri)"
+    ]
+  },
+  {
+    "n": 39,
+    "group": "kirik",
+    "title": "Distal radius kırığı, ligaman yırtığı",
+    "stem": "38 yaşında kadın, düşme sonrası eklemde ağrı ve hareket kısıtlılığı",
+    "questions": [
+      "PA ve lateral grafide gördüğünüz patolojik bulguları tanımlayınız.",
+      "Grafide karpal kemikleri gösteriniz.",
+      "Ligaman yırtığı kuşkusunda hangi görüntüleme yöntemi kullanılır?"
+    ],
+    "answers": [
+      "Distal radiusta fraktür",
+      "Radialden ulnar tarafa doğru proksimalde: skafoid, lunat, triquetrum, pisiforme; distalde: trapezium, trapezoideum, kapitatum, hamatum",
+      "MR"
+    ]
+  },
+  {
+    "n": 40,
+    "group": "kirik",
+    "title": "Distal radius kırığı, kırık komplikasyonları",
+    "stem": "33 yaşında kadın, düşme sonrası eklemde ağrı ve hareket kısıtlılığı",
+    "questions": [
+      "PA ve lateral grafide gördüğünüz patolojik bulguları tanımlayınız.",
+      "Grafide karpal kemikleri gösteriniz.",
+      "Kırık komplikasyonlarını anlatınız."
+    ],
+    "answers": [
+      "Distal radiusta fraktür",
+      "Radialden ulnar tarafa doğru proksimalde: skafoid, lunat, triquetrum, pisiforme; distalde: trapezium, trapezoideum, kapitatum, hamatum",
+      "Erken dönem: nörovasküler hasar; viseral organ hasarı, pnömotoraks; hemartroz; rabdomyoliz; açık kırıklarda lokal yumuşak doku enfeksiyonu ve cilt laserasyonu; yağ embolisi; şok; kompartman sendromu. Geç dönem: geç union; malunion; non-union; eklem kontraktürleri; myozitis ossifikans; avasküler nekroz; refleks sempatik distrofi; osteomyelit; büyüme bozuklukları ve deformite."
+    ]
+  },
+  {
+    "n": 41,
+    "group": "kirik",
+    "title": "Distal radius kırığı, kırık tipleri",
+    "stem": "59 yaşında kadın, ev içinde düşme sonrası eklemde ağrı ve hareket kısıtlılığı",
+    "questions": [
+      "Bir kemik veya eklem grafisini değerlendirirken temel olarak nelere dikkat edersiniz?",
+      "PA ve lateral grafide gördüğünüz patolojik bulguları tanımlayınız.",
+      "Grafide karpal kemikleri gösteriniz.",
+      "Kırık çeşitlerini anlatınız."
+    ],
+    "answers": [
+      "",
+      "Distal radiusta fraktür",
+      "Radialden ulnar tarafa doğru proksimalde: skafoid, lunat, triquetrum, pisiforme; distalde: trapezium, trapezoideum, kapitatum, hamatum",
+      "Yaş ağaç kırığı (inkomplet kırık), transvers kırık, oblik kırık, kompresyon kırığı, parçalı kırık; açık / kapalı kırıklar; patolojik kırık / kompresyon kırığı / stres-yorgunluk kırıkları"
+    ]
+  },
+  {
+    "n": 42,
+    "group": "kemik-tumor",
+    "title": "Proksimal radiusta malign kitle (Ewing sarkomu)",
+    "stem": "27 yaşında erkek, ön kol proksimalde ağrı-şişlik",
+    "questions": [
+      "Dirsek eklemini oluşturan kemikleri gösteriniz.",
+      "AP ve yan dirsek grafisinde gördüğünüz kemik lezyonunu tanımlayınız.",
+      "Benign/malign lezyon ayırıcı tanısında nelere dikkat edilir?",
+      "Lezyonun malign mi benign mi olduğunu düşünüyorsunuz?",
+      "Malign kemik tümörlerinde lokal evrelendirme hangi görüntüleme yöntemi ile yapılır?"
+    ],
+    "answers": [
+      "Humerus, radius, ulna",
+      "Proksimal radiusta malign kitle, korteks harabiyeti, yumuşak doku komponenti",
+      "Korteks bütünlüğü, periost reaksiyonu, yumuşak doku komponenti, litik lezyonlarda geçiş zonunun geniş veya dar olması, uzun kemiklerde kemiğin uzun aksına paralel / dik büyüme paterni, hasta yaşı ve lezyonun yerleşim yeri, klinikte ağrı olup olmaması",
+      "Malign",
+      "MR"
+    ],
+    "note": "Sunumda: Ewing sarkomlu olgu."
+  },
+  {
+    "n": 43,
+    "group": "kemik-tumor",
+    "title": "Ekzositoz",
+    "stem": "",
+    "questions": [
+      "Diz eklem grafisinde gördüğünüz patolojileri tanımlayınız.",
+      "Tanınız nedir?"
+    ],
+    "answers": [
+      "Ekzositozu tanımlaması gerekir",
+      ""
+    ],
+    "note": "Sunumdaki tek cevap notu: “Ekzositozu tanımlaması gerekir”."
+  },
+  {
+    "n": 44,
+    "group": "kemik-tumor",
+    "title": "Distal femur osteosarkomu",
+    "stem": "16 yaşında erkek, dizde ağrı ve şişlik",
+    "questions": [
+      "AP ve yan diz grafisinde gördüğünüz kemik lezyonunu tanımlayınız.",
+      "Benign/malign lezyon ayırıcı tanısında nelere dikkat edilir?",
+      "Lezyonun malign mi benign mi olduğunu düşünüyorsunuz?",
+      "Malign kemik tümörlerinde lokal evrelendirme hangi görüntüleme yöntemi ile yapılır?"
+    ],
+    "answers": [
+      "Distal femurda osteosarkom: distal femur metafizer bölgesinde oseöz matriksli (sklerotik), güneş ışını ve Codman üçgeni tarzında agresif periost reaksiyonu olan, yumuşak doku komponenti bulunan malign özellikte kitle lezyonu",
+      "Korteks bütünlüğü, periost reaksiyonu, yumuşak doku komponenti, litik lezyonlarda geçiş zonunun geniş veya dar olması, uzun kemiklerde kemiğin uzun aksına paralel / dik büyüme paterni, hasta yaşı ve lezyonun yerleşim yeri, klinikte ağrı olup olmaması",
+      "Malign",
+      "MR"
+    ]
+  },
+  {
+    "n": 45,
+    "group": "kemik-diger",
+    "title": "Sklerotik vertebra metastazları",
+    "stem": "50 yaşında kadın, meme kanseri",
+    "questions": [
+      "AP lumbosakral grafide gördüğünüz patolojik bulguları tanımlayınız.",
+      "Sklerotik metastaz hangi tümör metastazlarında sıktır?",
+      "Metastaz taramasında hangi görüntüleme yöntemi kullanılır?",
+      "Bilinen malignitesi olan olguda omurilik basısını en iyi hangi görüntüleme yöntemi gösterir?"
+    ],
+    "answers": [
+      "Multipl seviyede vertebralarda sklerotik metastazlar, vertebralarda kompresyonlar",
+      "Prostat ve meme ca",
+      "Sintigrafi / PET-BT",
+      "MRG"
+    ],
+    "note": "Slaytta direkt grafi ile koronal ve sagittal reformat BT görüntüleri var."
+  },
+  {
+    "n": 46,
+    "group": "kemik-diger",
+    "title": "Ankilozan spondilit",
+    "stem": "Bel ve sırt ağrısı, hareket kısıtlılığı, sabah tutukluğu olan 38 yaşında erkek",
+    "questions": [
+      "AP ve yan lumbosakral grafilerde gördüğünüz patolojik bulguları tanımlayınız.",
+      "HLA B-27(+) olduğu bilinen hastada tanınız nedir?",
+      "Bu hastalığı düşündüğünüz bir hastada ilk olarak hangi eklem grafisini istemelisiniz?"
+    ],
+    "answers": [
+      "Lomber aksta düzleşme, sindezmofit formasyonu, ligament kalsifikasyonu, osteopeni, vertebralarda yükseklik kaybı",
+      "Ankilozan spondilit",
+      "Sakroilyak eklem grafisi"
+    ]
+  },
+  {
+    "n": 47,
+    "group": "kemik-diger",
+    "title": "Femur metastazı ve patolojik kırık",
+    "stem": "Uylukta ağrı şikayeti ile gelen 55 yaşında kadın hastanın 5 gün arayla çekilen femur grafileri",
+    "questions": [
+      "Her iki grafide gördüğünüz patolojik bulguları tanımlayınız.",
+      "Travma öyküsü yok ve hasta meme kanseri ile izleniyorsa tanınız nedir?",
+      "Kırık komplikasyonları nelerdir?",
+      "Metastaz taramasında hangi görüntüleme yöntemi kullanılır?"
+    ],
+    "answers": [
+      "Femur diyafizinde multipl, bir kısmı intrakortikal litik lezyonlar",
+      "Kemik metastazı ve bunlara bağlı patolojik kırık",
+      "Erken dönem: nörovasküler hasar; viseral organ hasarı, pnömotoraks; hemartroz; rabdomyoliz; açık kırıklarda lokal yumuşak doku enfeksiyonu ve cilt laserasyonu; yağ embolisi; şok; kompartman sendromu. Geç dönem: geç union; malunion; non-union; eklem kontraktürleri; myozitis ossifikans; avasküler nekroz; refleks sempatik distrofi; osteomyelit; büyüme bozuklukları ve deformite.",
+      "Sintigrafi / PET-BT"
+    ]
+  },
+  {
+    "n": 48,
+    "group": "kemik-tumor",
+    "title": "Distal femur osteosarkomu (2)",
+    "stem": "",
+    "questions": [
+      "AP ve yan diz grafisinde gördüğünüz kemik lezyonunu tanımlayınız.",
+      "Benign/malign lezyon ayırıcı tanısında nelere dikkat edilir?",
+      "Lezyonun malign mi benign mi olduğunu düşünüyorsunuz?",
+      "Malign kemik tümörlerinde lokal evrelendirme hangi görüntüleme yöntemi ile yapılır?"
+    ],
+    "answers": [
+      "Distal femurda osteosarkom: distal femur metafizer bölgesinde oseöz matriksli (sklerotik), güneş ışını ve Codman üçgeni tarzında agresif periost reaksiyonu olan, yumuşak doku komponenti bulunan malign özellikte kitle lezyonu",
+      "Korteks bütünlüğü, periost reaksiyonu, yumuşak doku komponenti, litik lezyonlarda geçiş zonunun geniş veya dar olması, uzun kemiklerde kemiğin uzun aksına paralel / dik büyüme paterni, hasta yaşı ve lezyonun yerleşim yeri, klinikte ağrı olup olmaması",
+      "Malign",
+      "MR"
+    ]
+  },
+  {
+    "n": 49,
+    "group": "kemik-diger",
+    "title": "Multipl myelom (lateral kafa grafisi)",
+    "stem": "Yaygın kemik ağrısı, ALP ve LDH yüksekliği, böbrek fonksiyonlarında bozukluk nedeniyle araştırılan 62 yaşında hasta",
+    "questions": [
+      "Lateral kafa grafisinde gördüğünüz patolojik bulguları tanımlayınız ve hangi kalvarial kemiklerde olduğunu söyleyiniz.",
+      "Metastaz taramasında hangi görüntüleme yöntemi kullanılır?",
+      "Hastanın kemik sintigrafisi (-) ise tanınız nedir?"
+    ],
+    "answers": [
+      "Multipl myelom olgusu",
+      "Metastaz taraması için kemik sintigrafisi ve/veya PET-BT",
+      "Multipl myelom"
+    ]
+  },
+  {
+    "n": 50,
+    "group": "kemik-diger",
+    "title": "Kafada litik lezyonlar, multipl myelom",
+    "stem": "59 yaşında hasta, yaygın kemik ağrıları, hiperkalsemi (+)",
+    "questions": [
+      "AP ve yan kafa grafisinde gördüğünüz patolojik bulguları tanımlayınız ve hangi kalvarial kemiklerde olduğunu söyleyiniz.",
+      "Ayırıcı tanıda hangi hastalıkları düşünürsünüz?",
+      "Metastaz taramasında hangi görüntüleme yöntemi kullanılır?",
+      "Hastanın kemik sintigrafisi (-) ise tanınız nedir?"
+    ],
+    "answers": [
+      "Litik lezyonlar",
+      "Multipl myelom, metastaz",
+      "Metastaz tarama için sintigrafi",
+      "Sintigrafi negatif olguda multipl myelom"
+    ]
   }
 ];
