@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Radyoloji vakaları: liste</title><link rel="stylesheet" href="style.css"></head>
+<title>Radyoloji vakaları: liste</title><link rel="stylesheet" href="style.css?v=50"></head>
 <body>
 <header><div class="in"><h1>Radyoloji vakaları</h1><nav><a class="on" href="index.html">Liste</a><a href="quiz.html">Quiz</a></nav></div></header>
 <main>
@@ -8,7 +8,7 @@
 <div class="toc" id="toc"></div>
 <div id="list"></div>
 </main>
-<script src="data.js"></script>
+<script src="data.js?v=50"></script>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pad=n=>String(n).padStart(3,'0');
@@ -21,8 +21,8 @@ for(const g of GROUPS){
   let h=`<h2 class="group" id="${g.id}">${esc(g.name)}</h2>`;
   for(const c of cs){
     h+=`<div class="case" id="vaka-${c.n}"><h3><span class="num">Slayt ${c.n}</span> · ${esc(c.title)}</h3>
-<img class="img" loading="lazy" src="img/slide-${pad(c.n)}.jpg" alt="Slayt ${c.n} görüntüsü">
-<div class="src"><a href="full/slide-${pad(c.n)}.jpg" target="_blank">Orijinal slayt</a></div>
+<img class="img" loading="lazy" src="img/slide-${pad(c.n)}.jpg?v=50" alt="Slayt ${c.n} görüntüsü">
+<div class="src"><a href="full/slide-${pad(c.n)}.jpg?v=50" target="_blank">Orijinal slayt</a></div>
 ${c.stem?`<p class="stem">${esc(c.stem)}</p>`:''}<ol class="qa">`;
     c.questions.forEach((q,i)=>{const a=c.answers[i]||'';
       h+=`<li><div class="q">${esc(q)}</div>${a?`<div class="a">${esc(a)}</div>`:`<div class="a none">Sunumda yazılı cevap yok</div>`}</li>`;});

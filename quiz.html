@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Radyoloji vakaları: quiz</title><link rel="stylesheet" href="style.css"></head>
+<title>Radyoloji vakaları: quiz</title><link rel="stylesheet" href="style.css?v=50"></head>
 <body>
 <header><div class="in"><h1>Radyoloji quiz</h1><nav><a href="index.html">Liste</a><a class="on" href="quiz.html">Quiz</a></nav></div></header>
 <main>
@@ -22,7 +22,7 @@
   <div class="src hidden" id="srcbox"><a id="full" target="_blank">Orijinal slayt</a> · <a id="inlist">Listede gör</a></div>
 </div>
 </main>
-<script src="data.js"></script>
+<script src="data.js?v=50"></script>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pad=n=>String(n).padStart(3,'0');
@@ -41,7 +41,7 @@ function render(){
   $('prog').textContent=`Bu turda ${seen}/${total}`;
   $('num').textContent='Vaka';
   $('title').innerHTML=`<span class="num">Vaka</span>`;
-  $('img').src=`img/slide-${pad(c.n)}.jpg`;
+  $('img').src=`img/slide-${pad(c.n)}.jpg?v=50`;
   $('stem').textContent=c.stem||'';$('stem').classList.toggle('hidden',!c.stem);
   let h='';
   for(let i=0;i<shown;i++){
@@ -54,7 +54,7 @@ function render(){
   if(revealed&&c.note)$('note').textContent='Not: '+c.note;
   if(revealed){
     $('title').innerHTML=`<span class="num">Slayt ${c.n}</span> · ${esc(c.title)}`;
-    $('full').href=`full/slide-${pad(c.n)}.jpg`;$('inlist').href=`index.html#vaka-${c.n}`;
+    $('full').href=`full/slide-${pad(c.n)}.jpg?v=50`;$('inlist').href=`index.html#vaka-${c.n}`;
   }
   $('srcbox').classList.toggle('hidden',!revealed);
   const next=$('next');
